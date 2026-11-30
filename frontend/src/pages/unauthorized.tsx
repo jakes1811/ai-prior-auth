@@ -1,0 +1,2 @@
+import { Link } from "react-router-dom";
+export function UnauthorizedPage() { return <main className="grid min-h-screen place-items-center p-6 text-center"><div><h1 className="text-2xl font-semibold">Access denied</h1><p className="mt-2 text-slate-600">Your role does not permit access to that page.</p><Link className="mt-5 inline-block text-blue-700 underline" to="/dashboard">Return to dashboard</Link></div></main>; }
